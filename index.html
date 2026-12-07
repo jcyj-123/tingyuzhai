@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>听雨斋 · 云舟文集</title>
+  <meta name="description" content="云舟的个人文集。一卷青山，半窗烟雨。这里收录散文、随笔、游记与诗笺。">
+  <meta name="author" content="云舟">
+  <meta name="theme-color" content="#f3eddf">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="听雨斋 · 云舟文集">
+  <meta property="og:description" content="一卷青山，半窗烟雨。">
+  <meta property="og:image" content="https://jcyj-123.github.io/tingyuzhai/assets/img/og-cover.png">
+  <meta property="og:url" content="https://jcyj-123.github.io/tingyuzhai/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://jcyj-123.github.io/tingyuzhai/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/theme-init.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-home">
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="听雨斋首页">
+        <span class="brand-seal">听雨</span>
+        <span class="brand-text"><b>听雨斋</b><small>云舟文集</small></span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html" class="is-active">首页</a>
+        <a href="essays.html">文集</a>
+        <a href="index.html#poems">诗笺</a>
+        <a href="about.html">关于</a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换夜读模式">
+          <span class="theme-icon" aria-hidden="true">夜</span>
+          <span class="theme-label">夜读</span>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="打开菜单" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav aria-label="移动端导航">
+      <a href="index.html"><span>壹</span>首页</a>
+      <a href="essays.html"><span>贰</span>文集</a>
+      <a href="index.html#poems"><span>叁</span>诗笺</a>
+      <a href="about.html"><span>肆</span>关于</a>
+    </nav>
+    <p class="mobile-motto">一卷青山，半窗烟雨。</p>
+  </div>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-sun" aria-hidden="true"></div>
+      <svg class="hero-mountains" viewBox="0 0 1600 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="mFar" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8d9a92" stop-opacity=".18"/>
+            <stop offset="100%" stop-color="#6f7d74" stop-opacity=".38"/>
+          </linearGradient>
+          <linearGradient id="mMid" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#4d5b52" stop-opacity=".55"/>
+            <stop offset="100%" stop-color="#3a453e" stop-opacity=".8"/>
+          </linearGradient>
+          <linearGradient id="mNear" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#26302a" stop-opacity=".88"/>
+            <stop offset="100%" stop-color="#151a16" stop-opacity=".98"/>
+          </linearGradient>
+          <filter id="mistBlur" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="18"/>
+          </filter>
+        </defs>
+        <path fill="url(#mFar)" d="M0,470 C90,430 150,360 230,370 C310,380 340,300 420,290 C500,280 540,350 610,340 C700,326 750,240 840,250 C930,260 970,340 1050,330 C1140,318 1190,250 1280,270 C1370,290 1430,380 1600,410 L1600,720 L0,720 Z"/>
+        <path fill="url(#mMid)" d="M0,560 C100,520 160,450 250,455 C340,460 390,385 470,390 C560,396 610,470 700,470 C790,470 850,400 940,410 C1030,420 1080,500 1170,490 C1260,480 1330,420 1420,450 C1500,476 1550,520 1600,530 L1600,720 L0,720 Z"/>
+        <path fill="#f2ede1" opacity=".5" filter="url(#mistBlur)" d="M0,520 C250,470 380,540 620,515 C860,490 980,440 1220,490 C1380,522 1500,510 1600,495 L1600,580 C1400,600 1240,552 1080,570 C840,598 620,570 420,595 C260,614 120,590 0,610 Z"/>
+        <path fill="url(#mNear)" d="M0,650 C120,610 200,560 310,565 C420,570 480,520 570,540 C660,560 720,620 820,615 C920,610 980,555 1080,570 C1180,585 1250,640 1360,630 C1460,621 1530,590 1600,600 L1600,720 L0,720 Z"/>
+        <g fill="none" stroke="#1a211c" stroke-width="2" opacity=".55">
+          <path d="M1240,636 l0,-28 m0,10 l-9,-12 m9,20 l10,-14 m-10,28 l-12,-10 m12,20 l13,-12"/>
+          <path d="M1290,646 l0,-22 m0,8 l-8,-9 m8,15 l8,-11"/>
+          <path d="M1190,650 l0,-20 m0,7 l7,-8 m-7,14 l-7,-9"/>
+        </g>
+      </svg>
+      <div class="hero-mist hero-mist-1" aria-hidden="true"></div>
+      <div class="hero-mist hero-mist-2" aria-hidden="true"></div>
+      <svg class="hero-birds" viewBox="0 0 120 60" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M6,22 q8,-9 16,0 q8,-9 16,0"/>
+          <path d="M54,12 q6,-7 12,0 q6,-7 12,0"/>
+          <path d="M86,30 q5,-6 10,0 q5,-6 10,0"/>
+        </g>
+      </svg>
+
+      <div class="hero-inner">
+        <p class="hero-kicker reveal">云舟 · 个人文集<span>自二〇二一年秋</span></p>
+        <div class="hero-main">
+          <div class="hero-title-wrap reveal">
+            <h1 class="hero-title" id="heroTitle"><span>听</span><span>雨</span><span>斋</span></h1>
+            <span class="hero-seal" aria-hidden="true">听雨</span>
+          </div>
+          <div class="hero-side reveal">
+            <p class="hero-tagline">一卷青山，<br>半窗烟雨。</p>
+            <span class="hero-rule" aria-hidden="true"></span>
+            <p class="hero-verse">山中何事？<br>松花酿酒，春水煎茶。</p>
+            <span class="hero-verse-src">元 · 张可久</span>
+          </div>
+        </div>
+        <p class="hero-intro reveal">在这里，收着一些雨窗下写的字。<br>关于山，关于茶，关于旧书与故人。</p>
+        <div class="hero-actions reveal">
+          <a class="btn-ink" href="essays.html">展卷入斋<span aria-hidden="true">→</span></a>
+          <a class="btn-text" href="about.html">认得云舟</a>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#writings" aria-label="向下浏览">
+        <span>向下</span><i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <section class="section writings" id="writings">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <span class="section-num">壹</span>
+          <div class="section-title">
+            <span class="eyebrow">RECENT WRITINGS</span>
+            <h2>近日文章</h2>
+          </div>
+          <p class="section-note">雨窗下写的字，<br>给愿意慢下来的人。</p>
+        </header>
+
+        <div class="featured-grid" id="featuredPosts"></div>
+
+        <div class="section-foot reveal">
+          <a class="link-more" href="essays.html">览尽文集<span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="poetry-section" id="poems">
+      <div class="poetry-glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <header class="section-head section-head-light reveal">
+          <span class="section-num">贰</span>
+          <div class="section-title">
+            <span class="eyebrow">POEMS &amp; LYRICS</span>
+            <h2>诗笺</h2>
+          </div>
+          <p class="section-note">偶有所得，录于纸上。<br>平仄未工，聊寄闲情。</p>
+        </header>
+        <div class="poem-scrolls" id="poemScrolls"></div>
+        <p class="poem-foot reveal">诗不成家，字不成体，惟此心是真的。</p>
+      </div>
+    </section>
+
+    <section class="section about-teaser" id="about">
+      <div class="wrap about-grid">
+        <div class="about-art reveal" aria-hidden="true">
+          <div class="about-window">
+            <svg viewBox="0 0 400 400" class="about-scene">
+              <circle cx="260" cy="120" r="58" fill="#a8452f" opacity=".82"/>
+              <path d="M0,300 C70,270 110,230 170,240 C230,250 250,205 310,215 C360,223 380,255 400,260 L400,400 L0,400 Z" fill="#33403a" opacity=".9"/>
+              <path d="M0,340 C80,315 140,330 210,310 C280,290 330,305 400,295 L400,400 L0,400 Z" fill="#18201b"/>
+              <path d="M150,362 q18,-14 36,0 q18,-14 36,0" fill="none" stroke="#e8e1d2" stroke-width="2" opacity=".8"/>
+              <path d="M210,350 l0,-22 l12,22 z" fill="#e8e1d2" opacity=".7"/>
+            </svg>
+          </div>
+          <span class="about-art-name">云舟</span>
+          <span class="about-art-seal">听雨</span>
+        </div>
+        <div class="about-copy">
+          <header class="section-head section-head-inline reveal">
+            <span class="section-num">叁</span>
+            <div class="section-title">
+              <span class="eyebrow">ABOUT THE AUTHOR</span>
+              <h2>认得云舟</h2>
+            </div>
+          </header>
+          <p class="about-lead reveal">山中何所有，岭上多白云。<br>只可自怡悦，不堪持赠君。</p>
+          <p class="reveal">云舟，写作者，教书人。白天与文字、少年人打交道，夜里读书、写字，偶尔煮一壶粗茶，听窗外雨落。</p>
+          <p class="reveal">名字里的“舟”，是漂泊的意思，也是归来的意思。人这一生，无非是在水上走，找一个可以停泊的岸。听雨斋便是我的岸。</p>
+          <div class="about-sign reveal">
+            <span>云舟 谨识</span>
+            <a class="link-more" href="about.html">读其平生<span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="quote-band reveal">
+        <p>此中有真意，欲辨已忘言。</p>
+        <span>陶渊明 · 饮酒</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a class="footer-brand" href="index.html">
+          <span class="footer-seal">听雨</span>
+          <span><b>听雨斋</b><small>云舟文集</small></span>
+        </a>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="index.html">首页</a>
+          <a href="essays.html">文集</a>
+          <a href="index.html#poems">诗笺</a>
+          <a href="about.html">关于</a>
+        </nav>
+      </div>
+      <p class="footer-motto">山高水长，后会有期</p>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> 云舟 · 听雨斋</p>
+        <p>文字皆为原创，转载请联系</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

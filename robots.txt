@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jcyj-123.github.io/tingyuzhai/sitemap.xml

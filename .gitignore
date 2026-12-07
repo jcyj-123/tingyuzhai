@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+tools/bin/
+shot-*.png
+shot-*.jpg
+edge-out.txt
+edge-err.txt
+
