@@ -672,6 +672,12 @@ html[data-theme="dark"] .hero-sun { opacity: .28; }
   padding: clamp(90px, 11vw, 148px) 0;
 }
 
+.section[id],
+.poetry-section[id],
+.about-teaser[id] {
+  scroll-margin-top: 88px;
+}
+
 .section-head {
   display: grid;
   grid-template-columns: auto 1fr auto;

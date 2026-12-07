@@ -191,7 +191,7 @@
 
     if (filtersHost) {
       filtersHost.innerHTML = categories.map((cat) => `
-        <button class="filter-btn" type="button" data-cat="${cat}" aria-pressed="${cat === "全部"}">${cat}</button>`).join("");
+        <button class="filter-btn ${cat === "全部" ? "is-active" : ""}" type="button" data-cat="${cat}" aria-pressed="${cat === "全部"}">${cat}</button>`).join("");
       filtersHost.addEventListener("click", (e) => {
         const btn = e.target.closest(".filter-btn");
         if (!btn) return;
